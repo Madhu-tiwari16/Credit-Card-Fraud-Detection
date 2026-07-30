@@ -182,12 +182,7 @@ python creditcard_fraud_detection.py
 - ✅ End-to-end project pipeline
 - ✅ Business insight extraction from raw data
 
----
 
-## 🤝 Connect with Me
 
-- 💼 [LinkedIn](https://linkedin.com/in/ankith-k-367462219)
-- 📧 ankithsingh137@gmail.com
 
----
 
